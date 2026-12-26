@@ -8,6 +8,10 @@ measured red-team eval harness**.
 Inspired by production calendar work, reimplemented cleanly from free public APIs only
 (FRED CSV, BLS, ECB, WorldBank — all keyless here). No employer code, data, or secrets.
 
+**Live demo:** https://shivam1817.github.io/calendar-intelligence/ (static build; renders the
+1,015-observation snapshot from the live run below — run the API locally/in Docker for live
+filters, RAG and SSE). **Repo:** https://github.com/Shivam1817/calendar-intelligence
+
 ## Measured results (live run, 2026-12-26 — regenerate with the commands below)
 
 Live ingestion (`backend/scripts/bootstrap.py`, against the real APIs):

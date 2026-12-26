@@ -1,0 +1,33 @@
+{
+  "poll": {
+    "FRED": {
+      "source": "FRED",
+      "rows_upserted": 139,
+      "skipped_unknown_series": 0
+    },
+    "BLS": {
+      "source": "BLS",
+      "rows_upserted": 92,
+      "skipped_unknown_series": 0
+    },
+    "ECB": {
+      "source": "ECB",
+      "rows_upserted": 763,
+      "skipped_unknown_series": 0
+    },
+    "WorldBank": {
+      "source": "WorldBank",
+      "rows_upserted": 21,
+      "skipped_unknown_series": 0
+    }
+  },
+  "counts": {
+    "BLS": 92,
+    "ECB": 763,
+    "FRED": 139,
+    "WorldBank": 21
+  },
+  "total": 1015,
+  "repoll_before": 1015,
+  "repoll_after": 1015
+}

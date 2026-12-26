@@ -1,0 +1,14 @@
+.env
+*.db
+*.db-*
+__pycache__/
+.venv/
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
+.DS_Store
+backend/eval_calendar.db*
+backend/test_calendar.db*
+backend/live_calendar.db*

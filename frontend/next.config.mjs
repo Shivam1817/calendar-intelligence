@@ -4,5 +4,7 @@
 const nextConfig = {
   output: "export",
   images: { unoptimized: true },
+  // Set NEXT_PUBLIC_BASE_PATH=/<repo> only for the GitHub Pages build.
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH || "",
 };
 export default nextConfig;

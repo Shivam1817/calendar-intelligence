@@ -41,7 +41,7 @@ export default function Home() {
       setStaticMode(false);
     } catch {
       // Static-host demo: backend may be off; show the snapshot from the real live ingestion run.
-      const snap = await fetch("/sample.json").then((r) => r.json()).catch(() => null);
+      const snap = await fetch("sample.json").then((r) => r.json()).catch(() => null);
       if (snap) {
         setStaticMode(true);
         setTotal(snap.total_observations || 0);
